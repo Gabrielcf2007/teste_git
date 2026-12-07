@@ -2,3 +2,4 @@ Teste Git - O rato roeu a roupa do rei de Roma.
 Meu nome é Gabriel
 Tenho 19 anos de idade
 Sindrome de Asperger
+teste clone Git
